@@ -1,14 +1,14 @@
 rappel pour mwa
 =======================
 
-# git
+## git
 
 pour change de branch:
 `git checkout branch`
 puis:
 `git push -u origin branch`
 
-# postgreSQL
+## postgreSQL
 
 pour lancer:
 `psql`
