@@ -15,4 +15,4 @@ pour lancer:
 créer projet:  
 `CREATE DATABASE myproject;`  
 `CREATE USER myprojectuser WITH PASSWORD 'password';`  
-**attention à pas oublier les points virgules**
+**attention à pas oublier les points virgules**  
